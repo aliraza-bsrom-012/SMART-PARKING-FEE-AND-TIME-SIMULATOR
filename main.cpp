@@ -4,7 +4,7 @@
 #include <ctime>
 using namespace std;
 
-const int MAX_SLOTS = 20;   // total parking capacity
+const int MAX_SLOTS = 20;   
 
 // Time is stored as "minutes since 1 January 1970"
 typedef long Stamp;
